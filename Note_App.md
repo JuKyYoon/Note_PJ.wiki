@@ -3,9 +3,9 @@
 * 텍스트 꾸미기 가능 (Bold,Italic,Underline,Monospace)
 * 목차 기능 추가
 * 검색기능과 사이드메뉴는 추후 추가 예정
-* mongoDB와 연동시켜 저장 가능
+* mongoDB와 연동시켜 저장만 가능
 * 상단바를 통해 다른 메뉴로 이동 가능
-
+* 단축기를 통해 텍스트 편집 가능
 
 # Account
 * 파일 백업기능 추가 예정...
@@ -19,3 +19,11 @@
 # Setting
 * 전체적인 노트 색깔을 변경 가능하게 할 기능
 * 을 추가할 것입니다.
+
+# Server
+* Node.js - express.js사용
+* 리액트 라우터 사용
+* Header파일을 다시 불러오지 않고 다른 부분만 렌더링
+
+# Local
+* 폴더로 component와 container를 구분

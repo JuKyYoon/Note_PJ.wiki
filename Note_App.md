@@ -24,6 +24,9 @@
 * mongoose를 사용하여 db사용
 * schema로 메모가 무엇을 저장할지 정해줌 : body와 date
 
+# Setting
+* 색깔에 해당하는 단어를 치면 그 단어에 해당하는 색으로 배경색을 바꾸려고 했으나 배경색을 바꾸지 못하고 div색만 바꾸었다
+
 # Local
 * 폴더로 component와 container를 구분
 * container에 담겨있는 각각의 자바스크립트 파일은 하나의 화면을 담당한다

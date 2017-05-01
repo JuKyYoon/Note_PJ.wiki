@@ -1,3 +1,5 @@
+### Node.js + React + MongoDB
+
 ## Electron
 * Electron을 통해 앱 패키징을 하였다.
 
@@ -40,6 +42,7 @@
 * 오늘 날짜가 아닌 곳에 있으면 상단에 오늘날짜로 가는 링크 생김
 
 ## Server
+* node.js의 express이용
 * mongoose를 이용해서 db와 연결한다,
 * schema를 이용해서 메모 형식을 정해주고 날짜 형식을 정해준다
 * 삭제,추가,보기 는 모두 app.post를 이용하였다.
@@ -55,5 +58,5 @@
 ## 구현 안 된 부분
 * Update : 파일은 만들어 놓았는데, url이동시 object를 보내는 것을 하지 못해서 구현하지 못했다.
 
-## 도움
-* 양준혁
+## 도움 주신 분
+* [양준혁](https://github.com/JoonHyukYang)
